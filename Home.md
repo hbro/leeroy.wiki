@@ -4,7 +4,7 @@ terminal.
 
 - [Installing](Installing): release archives, building from source
 - [Configuration](Configuration): the config file, env vars, TLS, colours
-- [Connecting](Connecting): authentication headers, proxies
+- [Connecting](Connecting): authentication (plain HTTP headers for now), proxies
 - [Using Leeroy](Using-Leeroy): tabs and global keys
 - [Jobs and Builds](Jobs-and-Builds): job list, build details, console
   output, build history
